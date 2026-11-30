@@ -44,7 +44,7 @@ repos:
     hooks:
       - id: autoflake
   - repo: https://github.com/PyCQA/isort
-    rev: 9.0.2
+    rev: 10.0.0b3
     hooks:
       - id: isort
   - repo: https://github.com/asottile/yesqa
@@ -68,7 +68,7 @@ repos:
           - --skip
           - B101
   - repo: https://github.com/PyCQA/flake8
-    rev: 7.4.1
+    rev: 7.5.0
     hooks:
       - id: flake8
         additional_dependencies:
@@ -77,12 +77,12 @@ repos:
           - flake8-typing-imports
           - pep8-naming
   - repo: https://github.com/pre-commit/mirrors-mypy
-    rev: v2.4.0
+    rev: v2.4.1
     hooks:
       - id: mypy
         args: []
   - repo: https://github.com/asottile/blacken-docs
-    rev: 1.20.0
+    rev: 1.21.0
     hooks:
       - id: blacken-docs
   - repo: https://github.com/johnfraney/flake8-markdown
